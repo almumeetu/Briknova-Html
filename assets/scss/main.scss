@@ -1,0 +1,93 @@
+/*-----------------------------------------------------------------------------------
+
+    Theme Name: Real State  – HTML5 Template
+    Author: NoboThemes
+    Support: support@nobothemes.com
+    Description: Real State  – HTML5 Template
+    Version: 0
+
+-----------------------------------------------------------------------------------
+
+/************ TABLE OF CONTENTS ***************
+
+	-----------------
+    01. COMPONENTS CSS
+	-----------------
+		1.1 Theme Default
+		1.2 Breadcrumb
+		1.3 Buttons
+		1.4 Common
+		1.5 Footer-v2
+		1.6 Footer
+		1.7 Header-v2
+		1.8 Header
+		1.9 Menu
+		1.10 Offcanvas
+		1.11 Pagination
+		1.12 Sidebar
+
+	-----------------
+    02. PAGES CSS
+	-----------------
+		2.1 Index
+		2.2 Index-2
+		2.3 About Us
+		2.4 404
+		2.5 Awards
+		2.6 Blog
+		2.7 Blog Details
+		2.8 Career
+		2.9 Career Details
+		2.10 Contact Us
+		2.11 Faq
+		2.12 Project
+		2.13 Project Details
+		2.14 Service
+		2.15 Service Details
+		2.16 Team Details
+		2.17 Testimonial
+
+	-----------------
+    03. UTILS CSS
+	-----------------
+		3.1 Breakpoints
+		3.2 Colors
+		3.3 Typography
+		3.4 Mixins
+		3.5 Variables
+		3.6 Root
+		3.7 Spacing
+
+**********************************************/
+
+@use "./utils/index";
+
+@import "components/theme";
+@import "components/buttons";
+@import "components/menu";
+@import "components/header";
+@import "components/header-v2";
+@import "components/footer";
+@import "components/footer-v2";
+@import "components/common";
+@import "components/offcanvas";
+@import "components/sidebar";
+@import "components/pagination";
+@import "components/breadcrumb";
+@import "pages/index";
+@import "pages/index-2";
+@import "pages/blog";
+@import "pages/blog-details";
+@import "pages/services";
+@import "pages/projects";
+@import "pages/service-details";
+@import "pages/team-details";
+@import "pages/project-details";
+@import "pages/awards";
+@import "pages/career";
+@import "pages/career-details";
+@import "pages/404";
+@import "pages/faq";
+@import "pages/contact-us";
+@import "pages/testimonial";
+@import "pages/about-us";
